@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>إلى آياتي ❤️</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Great+Vibes&display=swap');
+*{box-sizing:border-box}body{margin:0;min-height:100vh;font-family:Cairo,sans-serif;background:linear-gradient(135deg,#ffd8e7,#fff0f5,#f5b4cf);color:#511d35;overflow-x:hidden}
+.bg span{position:fixed;bottom:-40px;animation:up 8s linear infinite;opacity:.5;font-size:25px}.bg span:nth-child(1){left:7%}.bg span:nth-child(2){left:25%;animation-delay:2s}.bg span:nth-child(3){left:45%;animation-delay:4s}.bg span:nth-child(4){left:68%;animation-delay:1s}.bg span:nth-child(5){left:88%;animation-delay:3s}@keyframes up{to{transform:translateY(-115vh) rotate(20deg);opacity:0}}
+.wrap{width:min(94%,560px);margin:35px auto}.card{background:#ffffffdd;backdrop-filter:blur(15px);border:1px solid #fff;border-radius:30px;padding:30px 25px;box-shadow:0 25px 70px #7d2a4b30;text-align:center}
+.heart{font-size:55px;animation:pulse 1.5s infinite}@keyframes pulse{50%{transform:scale(1.12)}}h1{font-size:30px;margin:8px}p{line-height:1.9}.btn,.opt{border:0;border-radius:16px;padding:14px 18px;font:600 16px Cairo;cursor:pointer}.btn{background:#d64b7b;color:white;width:100%;margin-top:12px}.opt{background:#fff0f5;color:#762143;box-shadow:0 5px 15px #7d2a4b12}.opts{display:grid;gap:10px;margin-top:20px}.progress{height:7px;background:#f4d5e0;border-radius:10px;overflow:hidden}.progress b{display:block;height:100%;background:#d64b7b;width:0;transition:.4s}.hidden{display:none}.final h2{font-family:"Great Vibes",cursive;font-size:64px;color:#c82f68;margin:8px}.counter{font-size:18px;font-weight:700;background:#fff0f5;border-radius:20px;padding:15px;margin:20px 0}.letter{background:#fff8fb;border-radius:20px;padding:18px;text-align:right;line-height:2}.mini{font-size:13px;opacity:.65}
+</style>
+</head>
+<body>
+<div class="bg"><span>❤️</span><span>💗</span><span>💕</span><span>💖</span><span>💞</span></div>
+<div class="wrap"><div class="card">
+
+<section id="intro">
+<div class="heart">💗</div>
+<h1>إلى آياتي حبيبتي</h1>
+<p>من يوم <b>18/1/2026</b> بدأت حكاية صغيرة…<br>واليوم عندي لك كم سؤال قبل ما أوصلك لشيء مهم ❤️</p>
+<div class="counter" id="days"></div>
+<button class="btn" onclick="start()">ابدئي الحكاية 🌷</button>
+</section>
+
+<section id="quiz" class="hidden">
+<div class="progress"><b id="bar"></b></div><p id="num"></p>
+<h2 id="q"></h2><div class="opts" id="opts"></div>
+<button class="btn hidden" id="next" onclick="next()">كملي 💕</button>
+</section>
+
+<section id="final" class="hidden final">
+<div class="heart">❤️</div><p>من 18 يناير 2026 إلى اليوم...</p>
+<div class="counter" id="counter2"></div>
+<h2>أحبك آياتي</h2>
+<div class="letter">
+يا آياتي حبيبتي،<br>
+من يوم بدأنا نتكلم في 18/1/2026 وأنتِ صرتِ جزءًا جميلًا من أيامي.  
+يمكن ما أعرف أوصف كل اللي بقلبي بالكلام، بس أعرف شيء واحد أكيد:<br><br>
+<b>أحبك آياتي حبيبتي ❤️</b><br>
+وأتمنى تظل ضحكتك من أجمل الأشياء اللي أعرفها.
+</div>
+<p class="mini">وهذه ليست النهاية… هذه بداية حكايتنا فقط ✨</p>
+</section>
+
+</div></div>
+<script>
+const startDate=new Date(2026,0,18);
+function count(){
+ let now=new Date(),d=Math.floor((now-startDate)/86400000);
+ let text=`صار لنا ${d} يوم من يوم بدأنا نتكلم ❤️`;
+ document.getElementById('days').textContent=text;
+ document.getElementById('counter2').textContent=text;
+}
+count();setInterval(count,60000);
+const qs=[
+["أول سؤال… لو رجعنا لأول يوم تكلمنا فيه، شو بتقولي لآية وقتها؟",["خلي قلبك جاهز ❤️","ما توقعت نوصل لهون 🥹","كنت رح أفرح أكثر 💗","ولا شيء… خلينا نعيشها من جديد 😌"]],
+["شو أكثر شيء بتحبيه في علاقتنا؟",["الاهتمام 💕","الضحك والهبل 😂","الأمان والراحة 🥹","كل التفاصيل الصغيرة ❤️"]],
+["لو قضينا يوم كامل مع بعض، شو تختارين؟",["نمشي ونحكي بالساعات 🌷","نضحك طول اليوم 😂","جلسة هادية نحكي فيها عن كل شيء ☕","أي شيء دام معك ❤️"]],
+["كم بتعطيني من 10 كحبيب؟ 😌",["10/10 ❤️","100/10 😭","لا يوجد مقياس أصلاً 🥹","لسه تحت الاختبار 😂"]],
+["آخر سؤال… مين آياتي؟",["أجمل بنت ❤️","حبيبتي 💗","قطعة من قلبي 🥹","كل الإجابات السابقة ✨"]]
+];
+let i=0,chosen=false;
+function start(){intro.classList.add('hidden');quiz.classList.remove('hidden');render()}
+function render(){chosen=false;num.textContent=`السؤال ${i+1} من ${qs.length}`;q.textContent=qs[i][0];bar.style.width=(i/qs.length*100)+'%';opts.innerHTML='';next.classList.add('hidden');
+qs[i][1].forEach(t=>{let b=document.createElement('button');b.className='opt';b.textContent=t;b.onclick=()=>{chosen=true;[...opts.children].forEach(x=>x.style.opacity=.5);b.style.opacity=1;next.classList.remove('hidden')};opts.appendChild(b)})}
+function next(){if(!chosen)return;i++;if(i===qs.length){quiz.classList.add('hidden');final.classList.remove('hidden');bar.style.width='100%'}else render()}
+</script>
+</body>
+</html>
